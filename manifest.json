@@ -1,0 +1,17 @@
+{
+  "name": "NOOR — Muslim Companion",
+  "short_name": "NOOR",
+  "description": "A peaceful, spiritual, modern Muslim digital companion for Salah, Quran, Duas, Qibla and reflection.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030c0a",
+  "theme_color": "#061a14",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
